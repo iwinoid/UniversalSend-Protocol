@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UniversalSend.Protocol/UniversalSend.Protocol.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UniversalSend.Protocol.Tests/UniversalSend.Protocol.Tests.csproj" />
+  </Folder>
+</Solution>

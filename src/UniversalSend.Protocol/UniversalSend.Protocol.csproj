@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>UniversalSend.Protocol</AssemblyName>
+    <RootNamespace>UniversalSend.Models.Protocol</RootNamespace>
+    <PackageId>UniversalSend.Protocol</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>iwinoid</Authors>
+    <Description>LocalSend v2.2 protocol core used by UniversalSend Extended.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="UniversalSend.Protocol.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>
+
